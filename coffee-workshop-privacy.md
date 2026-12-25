@@ -80,4 +80,4 @@ This Privacy Policy may be updated to reflect changes in app functionality or ap
 
 If you have any questions about this Privacy Policy, please contact the developer at:
 
-Email: kumorilab@gmail.com
+Email: cafetaicat@gmail.com
