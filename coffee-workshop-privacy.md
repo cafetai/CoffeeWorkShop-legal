@@ -37,7 +37,7 @@ https://www.apple.com/legal/privacy/
 
 如對本隱私權政策有任何疑問，請透過以下電子郵件聯絡開發者。
 
-Email：kumorilab@gmail.com
+Email：cafetaicat@gmail.com
 
 ---
 
