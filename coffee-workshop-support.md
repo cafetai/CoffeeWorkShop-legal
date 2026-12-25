@@ -27,7 +27,7 @@ Coffee Workshop is a casual coffee stand management simulation game featuring a 
 
 If you encounter any issues, have questions, or would like to suggest improvements, please contact the developer by email.
 
-Email: kumorilab@gmail.com
+Email: cafetaicat@gmail.com
 
 To help identify the issue, please include:
 
